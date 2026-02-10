@@ -13,6 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
+  <!-- Devicon CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 
 <body>
@@ -21,6 +23,12 @@
   <!-- Header -->
   <header>
     <div class="logo">Shankar's Portfolio</div>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
     <nav>
       <ul>
         <li><a href="#hero">Home</a></li>
@@ -72,7 +80,8 @@
   <!-- About Section -->
   <section class="about-section" id="about">
     <h1>About Me</h1>
-    <div class="about-content">
+    <div class="about-content reveal-content">
+      <div class="about-icon"><i class="fas fa-user-astronaut"></i></div>
       <p>
         As a <strong>2025 AI & ML Graduate</strong>, I blend strong algorithmic roots with comprehensive engineering
         capabilities.
@@ -95,32 +104,12 @@
   <!-- Qualification Section -->
   <section class="qualification-section" id="education">
     <h1>Qualification</h1>
-    <div class="timeline">
-      <!-- Item 1: B.Tech -->
-      <div class="timeline-item left">
-        <div class="timeline-content">
-          <span class="year">2021 - 2025</span>
-          <h3>B.Tech - AI & ML (CSE)</h3>
-          <p>Nalla Malla Reddy Engineering College</p>
-        </div>
-      </div>
-
-      <!-- Item 2: Intermediate -->
-      <div class="timeline-item right">
-        <div class="timeline-content">
-          <span class="year">2019 - 2021</span>
-          <h3>Intermediate - MPC</h3>
-          <p>Sri Chaitanya Junior Kalasala</p>
-        </div>
-      </div>
-
-      <!-- Item 3: School -->
-      <div class="timeline-item left">
-        <div class="timeline-content">
-          <span class="year">2018 - 2019</span>
-          <h3>SSC - High School</h3>
-          <p>St. Venus High School</p>
-        </div>
+    <div class="qualification-container">
+      <div class="qualification-card">
+        <div class="qual-icon"><i class="fas fa-graduation-cap"></i></div>
+        <span class="year">2021 - 2025</span>
+        <h3>B.Tech - AI & ML (CSE)</h3>
+        <p>Nalla Malla Reddy Engineering College</p>
       </div>
     </div>
   </section>
@@ -130,74 +119,145 @@
   <section class="skills-section" id="skills">
     <h1>My Tech Stack</h1>
 
-    <div class="skills-grid">
-      <!-- Frontend -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fas fa-laptop-code"></i>
-          <h3>Frontend</h3>
-        </div>
-        <div class="skill-tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+    <div class="skills-container">
+      <!-- Galaxy Portal -->
+      <div class="galaxy-portal-wrapper">
+        <div class="galaxy-portal" id="galaxyPortal">
+          <div class="galaxy-core"></div>
+          <div class="spiral-arms"></div>
         </div>
       </div>
 
-      <!-- Backend -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fas fa-server"></i>
-          <h3>Backend</h3>
-        </div>
-        <div class="skill-tags">
-          <span>Node.js</span><span>Express.js</span><span>Java</span><span>Python (Django, Flask)</span>
-        </div>
-      </div>
+      <!-- All Skills Pool -->
+      <div class="skills-garden" id="skillsGarden">
+        <!-- Frontend -->
+        <div class="skill-ball" title="HTML5"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+        <div class="skill-ball" title="CSS3"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+        <div class="skill-ball" title="JavaScript"><i
+            class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        <div class="skill-ball" title="React.js"><i class="devicon-react-original colored"></i><span>React</span></div>
 
-      <!-- Java Tech -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fab fa-java"></i>
-          <h3>Java Tech</h3>
+        <!-- Backend -->
+        <div class="skill-ball" title="Node.js"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
+        <div class="skill-ball" title="Express.js"><i class="devicon-express-original colored"></i><span>Express</span>
         </div>
-        <div class="skill-tags">
-          <span>JDBC</span><span>Hibernate</span><span>Servlets</span><span>Spring Boot</span>
-        </div>
-      </div>
+        <div class="skill-ball" title="Java"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+        <div class="skill-ball" title="Python"><i class="devicon-python-plain colored"></i><span>Python</span></div>
 
-      <!-- Databases -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fas fa-database"></i>
-          <h3>Databases</h3>
+        <!-- Java Tech -->
+        <div class="skill-ball" title="JDBC"><i class="fas fa-database" style="color: #4479A1;"></i><span>JDBC</span>
         </div>
-        <div class="skill-tags">
-          <span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span>
+        <div class="skill-ball" title="Hibernate"><i class="devicon-hibernate-plain colored"></i><span>Hibernate</span>
         </div>
-      </div>
+        <div class="skill-ball" title="Servlets"><i class="fas fa-server"
+            style="color: #f8981d;"></i><span>Servlets</span></div>
+        <div class="skill-ball" title="Spring Boot"><i class="devicon-spring-plain colored"></i><span>Spring Boot</span>
+        </div>
 
-      <!-- AI & ML -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fas fa-brain"></i>
-          <h3>AI & ML</h3>
+        <!-- Databases -->
+        <div class="skill-ball" title="MySQL"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+        <div class="skill-ball" title="PostgreSQL"><i
+            class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
+        <div class="skill-ball" title="MongoDB"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
+        <div class="skill-ball" title="Firebase"><i class="devicon-firebase-plain colored"></i><span>Firebase</span>
         </div>
-        <div class="skill-tags">
-          <span>AI Techniques</span><span>ML Algorithms</span><span>NLP Techniques</span>
-        </div>
-      </div>
 
-      <!-- Tools -->
-      <div class="skill-category">
-        <div class="cat-header">
-          <i class="fas fa-tools"></i>
-          <h3>Tools & DevOps</h3>
+        <!-- AI & ML -->
+        <div class="skill-ball" title="AI Techniques"><i class="fas fa-brain"
+            style="color: #FF00FF;"></i><span>AI</span></div>
+        <div class="skill-ball" title="ML Algorithms"><i class="fas fa-robot"
+            style="color: #00F2FF;"></i><span>ML</span></div>
+        <div class="skill-ball" title="NLP Techniques"><i class="fas fa-comment-dots"
+            style="color: #7000FF;"></i><span>NLP</span></div>
+
+        <!-- Tools -->
+        <div class="skill-ball" title="Git & GitHub"><i class="devicon-git-plain colored"></i><span>Git/GitHub</span>
         </div>
-        <div class="skill-tags">
-          <span>Git & GitHub</span><span>Postman</span><span>Vercel</span><span>Netlify</span><span>Render</span>
-        </div>
+        <div class="skill-ball" title="Postman"><i class="devicon-postman-plain colored"></i><span>Postman</span></div>
+        <div class="skill-ball" title="Vercel"><i class="devicon-vercel-original"
+            style="color: #fff;"></i><span>Vercel</span></div>
+        <div class="skill-ball" title="Netlify"><i class="devicon-netlify-plain colored"></i><span>Netlify</span></div>
       </div>
     </div>
+
+    <!-- Skills & Projects Animation Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const portal = document.getElementById('galaxyPortal');
+        const garden = document.getElementById('skillsGarden');
+        const balls = document.querySelectorAll('.skill-ball');
+        let skillsAnimated = false;
+
+        const revealTargets = '.project-card, .cert-box, .experience-card, .qualification-card, .contact-form, .reveal-content';
+
+        const mainObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              // Handle Skills Portal Trigger
+              if (entry.target.id === 'skills' && !skillsAnimated) {
+                skillsAnimated = true;
+                startGalaxyAnimation();
+              }
+
+              // Handle Staggered Entry (Unified)
+              if (entry.target.matches(revealTargets)) {
+                const element = entry.target;
+                const container = element.parentElement;
+                const siblings = Array.from(container.querySelectorAll(revealTargets));
+                const index = siblings.indexOf(element);
+                if (index !== -1) {
+                  element.style.transitionDelay = `${index * 0.1}s`;
+                }
+                element.classList.add('revealed');
+              }
+            }
+          });
+        }, { threshold: 0.1 });
+
+        // Observe the skills section
+        const skillsSec = document.getElementById('skills');
+        if (skillsSec) mainObserver.observe(skillsSec);
+
+        // Observe all animatable elements
+        document.querySelectorAll(revealTargets).forEach(el => {
+          mainObserver.observe(el);
+        });
+
+        function startGalaxyAnimation() {
+          portal.classList.add('open');
+          setTimeout(() => {
+            const gardenRect = garden.getBoundingClientRect();
+            const centerX = gardenRect.width / 2;
+            const centerY = gardenRect.height / 2;
+
+            balls.forEach((ball, index) => {
+              const ballRect = ball.getBoundingClientRect();
+              const bCenterX = ballRect.left + ballRect.width / 2 - gardenRect.left;
+              const bCenterY = ballRect.top + ballRect.height / 2 - gardenRect.top;
+              const diffX = centerX - bCenterX;
+              const diffY = centerY - bCenterY;
+
+              ball.style.transition = 'none';
+              ball.style.transform = `translate(${diffX}px, ${diffY}px) scale(0)`;
+              ball.style.opacity = '1';
+
+              setTimeout(() => {
+                ball.style.transition = 'all 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                ball.style.transform = 'translate(0, 0) scale(1)';
+                ball.classList.add('emerged');
+              }, index * 80);
+            });
+
+            setTimeout(() => {
+              portal.style.transform = 'translate(-50%, -50%) scale(0)';
+              portal.style.opacity = '0';
+            }, balls.length * 80 + 1000);
+          }, 800);
+        }
+      });
+    </script>
   </section>
+
 
   <!-- Projects Section -->
   <section class="projects-section" id="projects">
@@ -224,10 +284,7 @@
           <span class="project-tag">CSS</span>
           <span class="project-tag">JavaScript</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
 
       <!-- Project 2: HealthHub Management System -->
@@ -237,7 +294,8 @@
           <h3 class="project-title">HealthHub System</h3>
         </div>
         <p class="project-desc">
-          A comprehensive <strong>MERN Stack</strong> application with role-based architecture (Admin, Doctor, Patient,
+          A comprehensive <strong>MERN Stack</strong> application with role-based architecture (Admin, Doctor,
+          Patient,
           Staff).
           Admin manages CRUD for all users. Patients book appointments, upload docs, and pay bills.
           Doctors issue prescriptions and view reports. Staff manages schedules.
@@ -249,10 +307,7 @@
           <span class="project-tag">Express.js</span>
           <span class="project-tag">MongoDB</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
 
       <!-- Project 3: AI Resume Builder -->
@@ -272,10 +327,7 @@
           <span class="project-tag">Node.js</span>
           <span class="project-tag">AI Integration</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
     </div>
 
@@ -301,10 +353,7 @@
           <span class="project-tag">HTML/CSS</span>
           <span class="project-tag">PostgreSQL</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
 
       <!-- Project 5: Logistic Services -->
@@ -326,10 +375,7 @@
           <span class="project-tag">CSS</span>
           <span class="project-tag">PostgreSQL</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
     </div>
 
@@ -354,10 +400,7 @@
           <span class="project-tag">JavaScript</span>
           <span class="project-tag">SQL</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
 
       <!-- Project 7: Enhanced Fake News Detection -->
@@ -378,10 +421,7 @@
           <span class="project-tag">XGBoost/LSTM</span>
           <span class="project-tag">SQLite</span>
         </div>
-        <div class="project-links">
-          <a href="#" class="btn-project btn-code"><i class="fab fa-github"></i> Code</a>
-          <a href="#" class="btn-project btn-demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-        </div>
+
       </div>
     </div>
   </section>
@@ -419,12 +459,14 @@
     <h2 class="cert-subheading">Achievements</h2>
     <div class="achievements-box">
       <div class="cert-box achievement-card">
+        <div class="achievement-badge"><i class="fas fa-award"></i></div>
         <div class="cert-icon"><i class="fas fa-trophy"></i></div>
-        <h4>Smart India Hackathon Finalist</h4>
+        <h4>Smart India Hackathon Participator and Selected</h4>
         <p>Selected twice (2023 & 2024). Proposed innovative solutions and submitted ideas to the official Government
           SIH portal.</p>
       </div>
       <div class="cert-box achievement-card">
+        <div class="achievement-badge"><i class="fas fa-ribbon"></i></div>
         <div class="cert-icon"><i class="fas fa-file-signature"></i></div>
         <h4>Patent Issued</h4>
         <p>Awarded a government patent for the major project: 'Enhanced Fake News Detection Using NLP and ML
@@ -440,6 +482,7 @@
     <div class="experience-container">
       <!-- Experience 1: Web 3 Ventures -->
       <div class="experience-card">
+        <div class="experience-badge"><i class="fas fa-code"></i></div>
         <div class="experience-header">
           <div>
             <h3 class="role-title">Full Stack Developer</h3>
@@ -470,6 +513,7 @@
 
       <!-- Experience 2: QSpiders -->
       <div class="experience-card">
+        <div class="experience-badge"><i class="fas fa-user-cog"></i></div>
         <div class="experience-header">
           <div>
             <h3 class="role-title">Training cum Internship - Java Full Stack</h3>
@@ -478,7 +522,8 @@
           <div class="duration-dates">Training Completed</div>
         </div>
         <p class="experience-details">
-          Comprehensive training and internship focused on Java Full Stack Development. Mastered core and advanced Java
+          Comprehensive training and internship focused on Java Full Stack Development. Mastered core and advanced
+          Java
           concepts along with modern web technologies.
           Developed robust applications including <strong>Fresh Oven Bakery</strong> (Web Tech), <strong>Car Rental
             Management System</strong> (Servlets/JSP), and <strong>Logistic Services</strong> (Spring Boot).
@@ -567,6 +612,14 @@
         localStorage.setItem('theme', 'light');
         icon.className = 'fas fa-moon';
       }
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('nav ul li a').forEach(link => {
+      link.addEventListener('click', () => {
+        const toggle = document.getElementById('menu-toggle');
+        if (toggle) toggle.checked = false;
+      });
     });
   </script>
 </body>
